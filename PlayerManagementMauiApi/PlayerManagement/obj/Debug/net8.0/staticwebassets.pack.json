@@ -1,0 +1,61 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\Sonia\\Model_12_Angular\\Project\\soniya\\soniya\\PlayerManagement\\PlayerManagement\\wwwroot\\images\\0048c72b-607e-4a5f-97fc-a7a2417e9651_bb.jpg",
+      "PackagePath": "staticwebassets\\images\\0048c72b-607e-4a5f-97fc-a7a2417e9651_bb.jpg"
+    },
+    {
+      "Id": "E:\\Sonia\\Model_12_Angular\\Project\\soniya\\soniya\\PlayerManagement\\PlayerManagement\\wwwroot\\images\\02c59066-e45a-4f5a-9067-b2e50ac0ca6b_img4.png",
+      "PackagePath": "staticwebassets\\images\\02c59066-e45a-4f5a-9067-b2e50ac0ca6b_img4.png"
+    },
+    {
+      "Id": "E:\\Sonia\\Model_12_Angular\\Project\\soniya\\soniya\\PlayerManagement\\PlayerManagement\\wwwroot\\images\\08825dc1-8a1c-4309-b5fd-086a5f86f541_fantasy-bird-illustration.jpg",
+      "PackagePath": "staticwebassets\\images\\08825dc1-8a1c-4309-b5fd-086a5f86f541_fantasy-bird-illustration.jpg"
+    },
+    {
+      "Id": "E:\\Sonia\\Model_12_Angular\\Project\\soniya\\soniya\\PlayerManagement\\PlayerManagement\\wwwroot\\images\\7b00fcfa-b792-4b00-8794-13380d42ca5b_gg.jpg",
+      "PackagePath": "staticwebassets\\images\\7b00fcfa-b792-4b00-8794-13380d42ca5b_gg.jpg"
+    },
+    {
+      "Id": "E:\\Sonia\\Model_12_Angular\\Project\\soniya\\soniya\\PlayerManagement\\PlayerManagement\\wwwroot\\images\\88e5479a-ad94-4279-af6a-e1fd7cd0f43c_uuu.jpg",
+      "PackagePath": "staticwebassets\\images\\88e5479a-ad94-4279-af6a-e1fd7cd0f43c_uuu.jpg"
+    },
+    {
+      "Id": "E:\\Sonia\\Model_12_Angular\\Project\\soniya\\soniya\\PlayerManagement\\PlayerManagement\\wwwroot\\images\\9171bed0-8f67-4951-ab82-1557a9855174_images.jpg",
+      "PackagePath": "staticwebassets\\images\\9171bed0-8f67-4951-ab82-1557a9855174_images.jpg"
+    },
+    {
+      "Id": "E:\\Sonia\\Model_12_Angular\\Project\\soniya\\soniya\\PlayerManagement\\PlayerManagement\\wwwroot\\images\\978bd2b4-5418-4480-96a4-e6f4dfeaa4fa_ss.jpg",
+      "PackagePath": "staticwebassets\\images\\978bd2b4-5418-4480-96a4-e6f4dfeaa4fa_ss.jpg"
+    },
+    {
+      "Id": "E:\\Sonia\\Model_12_Angular\\Project\\soniya\\soniya\\PlayerManagement\\PlayerManagement\\wwwroot\\images\\a4961cb5-df15-4850-bab7-fdef412d1894_uuu.jpg",
+      "PackagePath": "staticwebassets\\images\\a4961cb5-df15-4850-bab7-fdef412d1894_uuu.jpg"
+    },
+    {
+      "Id": "E:\\Sonia\\Model_12_Angular\\Project\\soniya\\soniya\\PlayerManagement\\PlayerManagement\\wwwroot\\images\\e51b8066-80f5-4878-b3ae-4c60d2ae55b1_ddd.jpg",
+      "PackagePath": "staticwebassets\\images\\e51b8066-80f5-4878-b3ae-4c60d2ae55b1_ddd.jpg"
+    },
+    {
+      "Id": "E:\\Sonia\\Model_12_Angular\\Project\\soniya\\soniya\\PlayerManagement\\PlayerManagement\\wwwroot\\images\\f67e7986-dfd7-4249-823f-58c0f87ac7a6_img3.png",
+      "PackagePath": "staticwebassets\\images\\f67e7986-dfd7-4249-823f-58c0f87ac7a6_img3.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.PlayerManagement.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.PlayerManagement.props",
+      "PackagePath": "build\\PlayerManagement.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.PlayerManagement.props",
+      "PackagePath": "buildMultiTargeting\\PlayerManagement.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.PlayerManagement.props",
+      "PackagePath": "buildTransitive\\PlayerManagement.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

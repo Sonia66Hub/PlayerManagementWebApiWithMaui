@@ -1,0 +1,325 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\myclientmaui\\myclientmaui\\views\\trainerspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|solutionrelative:myclientmaui\\views\\trainerspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\myclientmaui\\myclientmaui\\views\\trainerdetailpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|solutionrelative:myclientmaui\\views\\trainerdetailpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\myclientmaui\\myclientmaui\\views\\trainerdetailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|solutionrelative:myclientmaui\\views\\trainerdetailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\myclientmaui\\myclientmaui\\viewmodels\\trainerdetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|solutionrelative:myclientmaui\\viewmodels\\trainerdetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\myclientmaui\\myclientmaui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|solutionrelative:myclientmaui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\myclientmaui\\myclientmaui\\viewmodels\\trainersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|solutionrelative:myclientmaui\\viewmodels\\trainersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\myclientmaui\\myclientmaui\\views\\trainerspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|solutionrelative:myclientmaui\\views\\trainerspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\myclientmaui\\myclientmaui\\messages\\trainersavedmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|solutionrelative:myclientmaui\\messages\\trainersavedmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\myclientmaui\\myclientmaui\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|solutionrelative:myclientmaui\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\myclientmaui\\myclientmaui\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|solutionrelative:myclientmaui\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\myclientmaui\\myclientmaui\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|solutionrelative:myclientmaui\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\myclientmaui\\myclientmaui\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|solutionrelative:myclientmaui\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MyClientMaui\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\myclientmaui\\myclientmaui\\services\\skillapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|solutionrelative:myclientmaui\\services\\skillapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\myclientmaui\\myclientmaui\\services\\trainerapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|solutionrelative:myclientmaui\\services\\trainerapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\myclientmaui\\myclientmaui\\converters\\imageurlconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|solutionrelative:myclientmaui\\converters\\imageurlconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\myclientmaui\\myclientmaui\\converters\\booltotextconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|solutionrelative:myclientmaui\\converters\\booltotextconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\myclientmaui\\myclientmaui\\models\\trainerreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|solutionrelative:myclientmaui\\models\\trainerreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\myclientmaui\\myclientmaui\\myclientmaui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{34D19DD2-EDC4-498A-B3E8-E969A8599B49}|MyClientMaui\\MyClientMaui.csproj|solutionrelative:myclientmaui\\myclientmaui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\App.xaml",
+              "RelativeDocumentMoniker": "MyClientMaui\\App.xaml",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\App.xaml",
+              "RelativeToolTip": "MyClientMaui\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-07-22T20:24:12.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "MyClientMaui\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\AppShell.xaml.cs",
+              "RelativeToolTip": "MyClientMaui\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T19:38:08.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\AppShell.xaml",
+              "RelativeDocumentMoniker": "MyClientMaui\\AppShell.xaml",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\AppShell.xaml",
+              "RelativeToolTip": "MyClientMaui\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-07-22T19:38:04.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TrainersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\Views\\TrainersPage.xaml.cs",
+              "RelativeDocumentMoniker": "MyClientMaui\\Views\\TrainersPage.xaml.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\Views\\TrainersPage.xaml.cs",
+              "RelativeToolTip": "MyClientMaui\\Views\\TrainersPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T19:36:45.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrainerDetailPage.xaml.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\Views\\TrainerDetailPage.xaml.cs",
+              "RelativeDocumentMoniker": "MyClientMaui\\Views\\TrainerDetailPage.xaml.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\Views\\TrainerDetailPage.xaml.cs",
+              "RelativeToolTip": "MyClientMaui\\Views\\TrainerDetailPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T19:35:24.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TrainerDetailPage.xaml",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\Views\\TrainerDetailPage.xaml",
+              "RelativeDocumentMoniker": "MyClientMaui\\Views\\TrainerDetailPage.xaml",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\Views\\TrainerDetailPage.xaml",
+              "RelativeToolTip": "MyClientMaui\\Views\\TrainerDetailPage.xaml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-07-22T19:18:42.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TrainersPage.xaml",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\Views\\TrainersPage.xaml",
+              "RelativeDocumentMoniker": "MyClientMaui\\Views\\TrainersPage.xaml",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\Views\\TrainersPage.xaml",
+              "RelativeToolTip": "MyClientMaui\\Views\\TrainersPage.xaml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAiwFoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-07-22T19:18:17.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\App.xaml.cs",
+              "RelativeDocumentMoniker": "MyClientMaui\\App.xaml.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\App.xaml.cs",
+              "RelativeToolTip": "MyClientMaui\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T20:24:20.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.g.i.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeDocumentMoniker": "MyClientMaui\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeToolTip": "MyClientMaui\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAD4v0QAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T20:28:15.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TrainersViewModel.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\ViewModels\\TrainersViewModel.cs",
+              "RelativeDocumentMoniker": "MyClientMaui\\ViewModels\\TrainersViewModel.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\ViewModels\\TrainersViewModel.cs",
+              "RelativeToolTip": "MyClientMaui\\ViewModels\\TrainersViewModel.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T19:02:30.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TrainerDetailViewModel.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\ViewModels\\TrainerDetailViewModel.cs",
+              "RelativeDocumentMoniker": "MyClientMaui\\ViewModels\\TrainerDetailViewModel.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\ViewModels\\TrainerDetailViewModel.cs",
+              "RelativeToolTip": "MyClientMaui\\ViewModels\\TrainerDetailViewModel.cs",
+              "ViewState": "AgIAAOkAAAAAAAAAAAAAAOkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T18:34:39.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SkillApiService.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\Services\\SkillApiService.cs",
+              "RelativeDocumentMoniker": "MyClientMaui\\Services\\SkillApiService.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\Services\\SkillApiService.cs",
+              "RelativeToolTip": "MyClientMaui\\Services\\SkillApiService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAACPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T18:33:17.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TrainerApiService.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\Services\\TrainerApiService.cs",
+              "RelativeDocumentMoniker": "MyClientMaui\\Services\\TrainerApiService.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\Services\\TrainerApiService.cs",
+              "RelativeToolTip": "MyClientMaui\\Services\\TrainerApiService.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAYwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T18:23:40.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TrainerSavedMessage.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\Messages\\TrainerSavedMessage.cs",
+              "RelativeDocumentMoniker": "MyClientMaui\\Messages\\TrainerSavedMessage.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\Messages\\TrainerSavedMessage.cs",
+              "RelativeToolTip": "MyClientMaui\\Messages\\TrainerSavedMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T18:21:59.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ImageUrlConverter.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\Converters\\ImageUrlConverter.cs",
+              "RelativeDocumentMoniker": "MyClientMaui\\Converters\\ImageUrlConverter.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\Converters\\ImageUrlConverter.cs",
+              "RelativeToolTip": "MyClientMaui\\Converters\\ImageUrlConverter.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T18:20:04.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BoolToTextConverter.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\Converters\\BoolToTextConverter.cs",
+              "RelativeDocumentMoniker": "MyClientMaui\\Converters\\BoolToTextConverter.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\Converters\\BoolToTextConverter.cs",
+              "RelativeToolTip": "MyClientMaui\\Converters\\BoolToTextConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T18:19:43.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TrainerReadDto.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\Models\\TrainerReadDto.cs",
+              "RelativeDocumentMoniker": "MyClientMaui\\Models\\TrainerReadDto.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\Models\\TrainerReadDto.cs",
+              "RelativeToolTip": "MyClientMaui\\Models\\TrainerReadDto.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAywBgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T18:14:08.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MyClientMaui\\MauiProgram.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\MauiProgram.cs",
+              "RelativeToolTip": "MyClientMaui\\MauiProgram.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T18:11:33.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MyClientMaui.csproj",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\MyClientMaui.csproj",
+              "RelativeDocumentMoniker": "MyClientMaui\\MyClientMaui.csproj",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\MyClientMaui\\MyClientMaui\\MyClientMaui.csproj",
+              "RelativeToolTip": "MyClientMaui\\MyClientMaui.csproj",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-22T18:09:23.588Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\PlayerManagementMauiApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CBF2FA23-DA01-4DB0-875E-412C800068BE}|PlayerManagement\\PlayerManagement.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\playermanagementmauiapi\\playermanagement\\models\\dtos\\trainercreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBF2FA23-DA01-4DB0-875E-412C800068BE}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\models\\dtos\\trainercreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBF2FA23-DA01-4DB0-875E-412C800068BE}|PlayerManagement\\PlayerManagement.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\playermanagementmauiapi\\playermanagement\\controllers\\trainerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBF2FA23-DA01-4DB0-875E-412C800068BE}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\controllers\\trainerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBF2FA23-DA01-4DB0-875E-412C800068BE}|PlayerManagement\\PlayerManagement.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\playermanagementmauiapi\\playermanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CBF2FA23-DA01-4DB0-875E-412C800068BE}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBF2FA23-DA01-4DB0-875E-412C800068BE}|PlayerManagement\\PlayerManagement.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\playermanagementmauiapi\\playermanagement\\models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBF2FA23-DA01-4DB0-875E-412C800068BE}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBF2FA23-DA01-4DB0-875E-412C800068BE}|PlayerManagement\\PlayerManagement.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\playermanagementmauiapi\\playermanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBF2FA23-DA01-4DB0-875E-412C800068BE}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBF2FA23-DA01-4DB0-875E-412C800068BE}|PlayerManagement\\PlayerManagement.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\playermanagementmauiapi\\playermanagement\\controllers\\skillscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBF2FA23-DA01-4DB0-875E-412C800068BE}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\controllers\\skillscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBF2FA23-DA01-4DB0-875E-412C800068BE}|PlayerManagement\\PlayerManagement.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\playermanagementmauiapi\\playermanagement\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBF2FA23-DA01-4DB0-875E-412C800068BE}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBF2FA23-DA01-4DB0-875E-412C800068BE}|PlayerManagement\\PlayerManagement.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\playermanagementmauiapi\\playermanagement\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBF2FA23-DA01-4DB0-875E-412C800068BE}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBF2FA23-DA01-4DB0-875E-412C800068BE}|PlayerManagement\\PlayerManagement.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\playermanagementmauiapi\\playermanagement\\migrations\\20250705161801_one.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBF2FA23-DA01-4DB0-875E-412C800068BE}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\migrations\\20250705161801_one.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/MasterDetailsPlayerApiDbs/True/SqlTable/dbo.Trainers.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/MasterDetailsPlayerApiDbs/True/SqlTable/dbo.Skills.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/MasterDetailsPlayerApiDbs/True/SqlTable/dbo.TrainerSkills.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBF2FA23-DA01-4DB0-875E-412C800068BE}|PlayerManagement\\PlayerManagement.csproj|c:\\module_maui\\my\\playermanagementwebapiwithmaui\\playermanagementmauiapi\\playermanagement\\migrations\\20250705155249_inint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBF2FA23-DA01-4DB0-875E-412C800068BE}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\migrations\\20250705155249_inint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Trainer.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\PlayerManagementMauiApi\\PlayerManagement\\Models\\Trainer.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Models\\Trainer.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\PlayerManagementMauiApi\\PlayerManagement\\Models\\Trainer.cs",
+              "RelativeToolTip": "PlayerManagement\\Models\\Trainer.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAywCwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T15:43:51.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\PlayerManagementMauiApi\\PlayerManagement\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\PlayerManagementMauiApi\\PlayerManagement\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "PlayerManagement\\Data\\AppDbContext.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAxwA4AAABAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T15:46:26.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SkillsController.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\PlayerManagementMauiApi\\PlayerManagement\\Controllers\\SkillsController.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Controllers\\SkillsController.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\PlayerManagementMauiApi\\PlayerManagement\\Controllers\\SkillsController.cs",
+              "RelativeToolTip": "PlayerManagement\\Controllers\\SkillsController.cs",
+              "ViewState": "AQIAAEwAAAAAAAAAAAAcwEoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T15:54:05.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrainersController.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\PlayerManagementMauiApi\\PlayerManagement\\Controllers\\TrainersController.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Controllers\\TrainersController.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\PlayerManagementMauiApi\\PlayerManagement\\Controllers\\TrainersController.cs",
+              "RelativeToolTip": "PlayerManagement\\Controllers\\TrainersController.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAAAJcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T15:54:41.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TrainerCreateUpdateDto.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\PlayerManagementMauiApi\\PlayerManagement\\Models\\DTOs\\TrainerCreateUpdateDto.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Models\\DTOs\\TrainerCreateUpdateDto.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\PlayerManagementMauiApi\\PlayerManagement\\Models\\DTOs\\TrainerCreateUpdateDto.cs",
+              "RelativeToolTip": "PlayerManagement\\Models\\DTOs\\TrainerCreateUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T15:44:36.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\PlayerManagementMauiApi\\PlayerManagement\\Program.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Program.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\PlayerManagementMauiApi\\PlayerManagement\\Program.cs",
+              "RelativeToolTip": "PlayerManagement\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T15:45:29.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\PlayerManagementMauiApi\\PlayerManagement\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\PlayerManagementMauiApi\\PlayerManagement\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "PlayerManagement\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAHUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T11:55:40.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\PlayerManagementMauiApi\\PlayerManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "PlayerManagement\\appsettings.json",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\PlayerManagementMauiApi\\PlayerManagement\\appsettings.json",
+              "RelativeToolTip": "PlayerManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-05T15:45:16.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "dbo.Trainers.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/MasterDetailsPlayerApiDbs/True/SqlTable/dbo.Trainers.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/MasterDetailsPlayerApiDbs/True/SqlTable/dbo.Trainers.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-06T09:35:49.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "dbo.TrainerSkills.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/MasterDetailsPlayerApiDbs/True/SqlTable/dbo.TrainerSkills.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/MasterDetailsPlayerApiDbs/True/SqlTable/dbo.TrainerSkills.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-06T09:35:59.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20250705161801_one.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\PlayerManagementMauiApi\\PlayerManagement\\Migrations\\20250705161801_one.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Migrations\\20250705161801_one.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\PlayerManagementMauiApi\\PlayerManagement\\Migrations\\20250705161801_one.cs",
+              "RelativeToolTip": "PlayerManagement\\Migrations\\20250705161801_one.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAgwA8AAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T16:18:01.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "dbo.Skills.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/MasterDetailsPlayerApiDbs/True/SqlTable/dbo.Skills.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/MasterDetailsPlayerApiDbs/True/SqlTable/dbo.Skills.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-06T09:36:03.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20250705155249_inint.cs",
+              "DocumentMoniker": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\PlayerManagementMauiApi\\PlayerManagement\\Migrations\\20250705155249_inint.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Migrations\\20250705155249_inint.cs",
+              "ToolTip": "C:\\Module_Maui\\My\\PlayerManagementWebApiWithMaui\\PlayerManagementMauiApi\\PlayerManagement\\Migrations\\20250705155249_inint.cs",
+              "RelativeToolTip": "PlayerManagement\\Migrations\\20250705155249_inint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T15:52:50.117Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

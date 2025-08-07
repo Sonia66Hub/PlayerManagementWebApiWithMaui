@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:MyClientMaui.ViewModels"
+             xmlns:model="clr-namespace:MyClientMaui.Models.DTOs"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             xmlns:converters="clr-namespace:MyClientMaui.Converters"
+             x:Class="MyClientMaui.Views.TrainersPage"
+             Title="Trainers List">
+    <ContentPage.Resources>
+        <converters:BoolToTextConverter x:Key="BoolToTextConverter" />
+        <converters:ImageUrlConverter x:Key="ImageUrlConverter" />
+    </ContentPage.Resources>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <HorizontalStackLayout Grid.Row="0" Spacing="5" Margin="10">
+            <Button Text="Add" Command="{Binding AddNewTrainerCommand}" />
+        </HorizontalStackLayout>
+
+        <ActivityIndicator IsRunning="{Binding IsLoading}" IsVisible="{Binding IsLoading}"
+                           Grid.Row="1" VerticalOptions="Center" HorizontalOptions="Center" />
+
+        <CollectionView ItemsSource="{Binding Trainers}"
+                        Grid.Row="1"
+                        SelectionMode="Single"
+                        SelectedItem="{Binding SelectedTrainer}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="model:TrainerReadDto">
+                    <Grid Padding="10">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <Image Source="{Binding Picture, Converter={StaticResource ImageUrlConverter}}"
+                               WidthRequest="60"
+                               HeightRequest="60"
+                               Aspect="AspectFill"
+                               Grid.Column="0" />
+
+                        <Grid Grid.Column="1" Padding="10,0" RowSpacing="5">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <!-- Name -->
+                                <RowDefinition Height="Auto" />
+                                <!-- Mobile -->
+                                <RowDefinition Height="Auto" />
+                                <!-- Email -->
+                                <RowDefinition Height="Auto" />
+                                <!-- Status -->
+                                <RowDefinition Height="Auto" />
+                                <!-- Skills Label -->
+                                <RowDefinition Height="*" />
+                                <!-- Skills List -->
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+
+                            <!-- Name -->
+                            <Label Text="Name:" FontAttributes="Bold" Grid.Row="0" Grid.Column="0" />
+                            <Label Text="{Binding TrainerName}" FontAttributes="Bold" Grid.Row="0" Grid.Column="1" />
+
+                            <!-- Mobile No -->
+                            <Label Text="Mobile No:" FontSize="Small" TextColor="Gray" Grid.Row="1" Grid.Column="0" />
+                            <Label Text="{Binding MobileNo}" FontSize="Small" TextColor="Gray" Grid.Row="1" Grid.Column="1" />
+
+                            <!-- Email -->
+                            <Label Text="Email:" FontSize="Small" TextColor="Gray" Grid.Row="2" Grid.Column="0" />
+                            <Label Text="{Binding Email}" FontSize="Small" TextColor="Gray" Grid.Row="2" Grid.Column="1" />
+
+                            <!-- Status -->
+                            <Label Text="Status:" FontSize="Small" TextColor="DarkGreen" Grid.Row="3" Grid.Column="0" />
+                            <Label Text="{Binding IsExperienced, Converter={StaticResource BoolToTextConverter}}"
+                                   FontSize="Small" TextColor="DarkGreen" Grid.Row="3" Grid.Column="1" />
+
+                            <!-- Skills Label -->
+                            <Label Text="Skills:" FontAttributes="Bold" Margin="0,5,0,0" Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="2" />
+
+                            <!-- Skills List -->
+                            <VerticalStackLayout Grid.Row="5" Grid.Column="0" Grid.ColumnSpan="2"
+                                                 BindableLayout.ItemsSource="{Binding TrainerSkills}" Spacing="5">
+                                <BindableLayout.ItemTemplate>
+                                    <DataTemplate x:DataType="model:TrainerSkillReadDto">
+                                        <Frame Padding="5" CornerRadius="5" BackgroundColor="#E0E0E0">
+                                            <HorizontalStackLayout Spacing="2">
+                                                <Label Text="{Binding SkillName}" FontSize="Small" />
+                                                <Label Text="{Binding Experience, StringFormat='({0} yrs)'}" FontSize="Small" TextColor="Gray" />
+                                            </HorizontalStackLayout>
+                                        </Frame>
+                                    </DataTemplate>
+                                </BindableLayout.ItemTemplate>
+                            </VerticalStackLayout>
+                        </Grid>
+
+                        <VerticalStackLayout Grid.Column="2" Spacing="5" VerticalOptions="Center" Margin="10,0,0,0">
+                            <Button Text="Edit"
+                                    Command="{Binding Source={RelativeSource AncestorType={x:Type local:TrainersViewModel}}, Path=EditTrainerFromItemCommand}"
+                                    CommandParameter="{Binding .}" />
+                            <Button Text="Delete"
+                                    Command="{Binding Source={RelativeSource AncestorType={x:Type local:TrainersViewModel}}, Path=DeleteTrainerFromItemCommand}"
+                                    CommandParameter="{Binding .}"
+                                    BackgroundColor="Red" />
+                        </VerticalStackLayout>
+
+                    </Grid>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+</ContentPage>

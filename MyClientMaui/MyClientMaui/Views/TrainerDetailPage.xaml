@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MyClientMaui.Views.TrainerDetailPage"
+             xmlns:local="clr-namespace:MyClientMaui.ViewModels"
+             Title="TrainerDetailPage">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <Image Source="{Binding ImageSource}"
+                   WidthRequest="150" HeightRequest="150" Aspect="AspectFill" />
+            <Button Text="Upload Image" Command="{Binding PickImageCommand}" HorizontalOptions="Center" />
+            <Grid ColumnDefinitions="Auto,*" VerticalOptions="Center">
+                <Label Text="Name:" Grid.Column="0" VerticalOptions="Center" />
+                <Entry Text="{Binding TrainerName}" Placeholder="Enter Name" Grid.Column="1" />
+            </Grid>
+            <Grid ColumnDefinitions="Auto,*" VerticalOptions="Center">
+                <Label Text="D.O.B:" Grid.Column="0" VerticalOptions="Center" />
+                <DatePicker Date="{Binding DateOfBirth}" Grid.Column="1" />
+            </Grid>
+            <Grid ColumnDefinitions="Auto,*" VerticalOptions="Center">
+                <Label Text="Is Experienced :" Grid.Column="0" VerticalOptions="Center" />
+                <CheckBox IsChecked="{Binding IsExperienced}" Grid.Column="1" />
+            </Grid>
+            <Grid ColumnDefinitions="Auto,*" VerticalOptions="Center">
+                <Label Text="Mobile No:" Grid.Column="0" VerticalOptions="Center" />
+                <Entry Text="{Binding MobileNo}" Placeholder="Enter Mobile" Grid.Column="1" />
+            </Grid>
+            <Grid ColumnDefinitions="Auto,*" VerticalOptions="Center">
+                <Label Text="Email:" Grid.Column="0" VerticalOptions="Center" />
+                <Entry Text="{Binding Email}" Placeholder="Enter Email" Grid.Column="1" />
+            </Grid>
+            <Label Text="Skills" FontAttributes="Bold" FontSize="Large" />
+            <Grid ColumnDefinitions="*, Auto, Auto" ColumnSpacing="10" VerticalOptions="Center">
+                <Picker Grid.Column="0"
+                        Title="Select Skill"
+                        ItemsSource="{Binding AvailableSkills}"
+                        ItemDisplayBinding="{Binding SkillName}"
+                        SelectedItem="{Binding SelectedAvailableSkill}" />
+                <Entry Grid.Column="1"
+                       Placeholder="Experience (years)"
+                       Keyboard="Numeric"
+                       Text="{Binding CurrentSkillExperience}" />
+                <Button Grid.Column="2"  Text="Add Skill"
+                        Command="{Binding AddSkillCommand}" />
+            </Grid>
+            <CollectionView ItemsSource="{Binding TrainerSkills}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Grid ColumnDefinitions="*,Auto,Auto" Padding="0,5">
+                            <Label Text="{Binding SkillName}" Grid.Column="0" VerticalOptions="Center" />
+                            <Label Text="{Binding Experience, StringFormat='Experience: {0} years'}" Grid.Column="1" VerticalOptions="Center" />
+                            <Button Grid.Column="2"
+                                    Text="Remove"
+                                    Command="{Binding Source={RelativeSource AncestorType={x:Type local:TrainerDetailViewModel}}, Path=RemoveSkillCommand}"
+                                    CommandParameter="{Binding .}"
+                                    BackgroundColor="LightCoral" />
+                        </Grid>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+            <Button Text="Save" Command="{Binding SaveTrainerCommand}" />
+            <Button Text="Delete" Command="{Binding DeleteTrainerCommand}" BackgroundColor="Red" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

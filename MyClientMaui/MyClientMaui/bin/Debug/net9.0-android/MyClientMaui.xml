@@ -1,0 +1,367 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>MyClientMaui</name>
+    </assembly>
+    <members>
+        <member name="T:MyClientMaui.ViewModels.TrainerDetailViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainerDetailViewModel.TrainerId">
+            <inheritdoc cref="F:MyClientMaui.ViewModels.TrainerDetailViewModel.trainerId"/>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainerDetailViewModel.TrainerName">
+            <inheritdoc cref="F:MyClientMaui.ViewModels.TrainerDetailViewModel.trainerName"/>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainerDetailViewModel.DateOfBirth">
+            <inheritdoc cref="F:MyClientMaui.ViewModels.TrainerDetailViewModel.dateOfBirth"/>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainerDetailViewModel.MobileNo">
+            <inheritdoc cref="F:MyClientMaui.ViewModels.TrainerDetailViewModel.mobileNo"/>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainerDetailViewModel.Email">
+            <inheritdoc cref="F:MyClientMaui.ViewModels.TrainerDetailViewModel.email"/>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainerDetailViewModel.Picture">
+            <inheritdoc cref="F:MyClientMaui.ViewModels.TrainerDetailViewModel.picture"/>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainerDetailViewModel.IsExperienced">
+            <inheritdoc cref="F:MyClientMaui.ViewModels.TrainerDetailViewModel.isExperienced"/>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainerDetailViewModel.AvailableSkills">
+            <inheritdoc cref="F:MyClientMaui.ViewModels.TrainerDetailViewModel.availableSkills"/>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainerDetailViewModel.SelectedAvailableSkill">
+            <inheritdoc cref="F:MyClientMaui.ViewModels.TrainerDetailViewModel.selectedAvailableSkill"/>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainerDetailViewModel.CurrentSkillExperience">
+            <inheritdoc cref="F:MyClientMaui.ViewModels.TrainerDetailViewModel.currentSkillExperience"/>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainerDetailViewModel.TrainerSkills">
+            <inheritdoc cref="F:MyClientMaui.ViewModels.TrainerDetailViewModel.trainerSkills"/>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainerDetailViewModel.ImageSource">
+            <inheritdoc cref="F:MyClientMaui.ViewModels.TrainerDetailViewModel.imageSource"/>
+        </member>
+        <member name="M:MyClientMaui.ViewModels.TrainerDetailViewModel.OnTrainerIdChanged(System.Int32)">
+            <summary>Executes the logic for when <see cref="P:MyClientMaui.ViewModels.TrainerDetailViewModel.TrainerId"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:MyClientMaui.ViewModels.TrainerDetailViewModel.TrainerId"/> is changed.</remarks>
+        </member>
+        <member name="F:MyClientMaui.ViewModels.TrainerDetailViewModel.addSkillCommand">
+            <summary>The backing field for <see cref="P:MyClientMaui.ViewModels.TrainerDetailViewModel.AddSkillCommand"/>.</summary>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainerDetailViewModel.AddSkillCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:MyClientMaui.ViewModels.TrainerDetailViewModel.AddSkill"/>.</summary>
+        </member>
+        <member name="F:MyClientMaui.ViewModels.TrainerDetailViewModel.removeSkillCommand">
+            <summary>The backing field for <see cref="P:MyClientMaui.ViewModels.TrainerDetailViewModel.RemoveSkillCommand"/>.</summary>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainerDetailViewModel.RemoveSkillCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand`1"/> instance wrapping <see cref="M:MyClientMaui.ViewModels.TrainerDetailViewModel.RemoveSkill(MyClientMaui.Models.DTOs.TrainerSkillDto)"/>.</summary>
+        </member>
+        <member name="F:MyClientMaui.ViewModels.TrainerDetailViewModel.saveCandidateCommand">
+            <summary>The backing field for <see cref="P:MyClientMaui.ViewModels.TrainerDetailViewModel.SaveCandidateCommand"/>.</summary>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainerDetailViewModel.SaveCandidateCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:MyClientMaui.ViewModels.TrainerDetailViewModel.SaveCandidate"/>.</summary>
+        </member>
+        <member name="F:MyClientMaui.ViewModels.TrainerDetailViewModel.pickImageCommand">
+            <summary>The backing field for <see cref="P:MyClientMaui.ViewModels.TrainerDetailViewModel.PickImageCommand"/>.</summary>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainerDetailViewModel.PickImageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:MyClientMaui.ViewModels.TrainerDetailViewModel.PickImage"/>.</summary>
+        </member>
+        <member name="F:MyClientMaui.ViewModels.TrainerDetailViewModel.deleteTrainerCommand">
+            <summary>The backing field for <see cref="P:MyClientMaui.ViewModels.TrainerDetailViewModel.DeleteTrainerCommand"/>.</summary>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainerDetailViewModel.DeleteTrainerCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:MyClientMaui.ViewModels.TrainerDetailViewModel.DeleteTrainer"/>.</summary>
+        </member>
+        <member name="T:MyClientMaui.ViewModels.TrainersViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainersViewModel.Trainers">
+            <inheritdoc cref="F:MyClientMaui.ViewModels.TrainersViewModel.trainers"/>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainersViewModel.IsLoading">
+            <inheritdoc cref="F:MyClientMaui.ViewModels.TrainersViewModel.isLoading"/>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainersViewModel.SelectedTrainer">
+            <inheritdoc cref="F:MyClientMaui.ViewModels.TrainersViewModel.selectedTrainer"/>
+        </member>
+        <member name="M:MyClientMaui.ViewModels.TrainersViewModel.OnSelectedTrainerChanged(MyClientMaui.Models.DTOs.TrainerReadDto)">
+            <summary>Executes the logic for when <see cref="P:MyClientMaui.ViewModels.TrainersViewModel.SelectedTrainer"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:MyClientMaui.ViewModels.TrainersViewModel.SelectedTrainer"/> is changed.</remarks>
+        </member>
+        <member name="F:MyClientMaui.ViewModels.TrainersViewModel.addNewTrainerCommand">
+            <summary>The backing field for <see cref="P:MyClientMaui.ViewModels.TrainersViewModel.AddNewTrainerCommand"/>.</summary>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainersViewModel.AddNewTrainerCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:MyClientMaui.ViewModels.TrainersViewModel.AddNewTrainer"/>.</summary>
+        </member>
+        <member name="F:MyClientMaui.ViewModels.TrainersViewModel.goToDetailsCommand">
+            <summary>The backing field for <see cref="P:MyClientMaui.ViewModels.TrainersViewModel.GoToDetailsCommand"/>.</summary>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainersViewModel.GoToDetailsCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:MyClientMaui.ViewModels.TrainersViewModel.GoToDetails"/>.</summary>
+        </member>
+        <member name="F:MyClientMaui.ViewModels.TrainersViewModel.deleteTrainerCommand">
+            <summary>The backing field for <see cref="P:MyClientMaui.ViewModels.TrainersViewModel.DeleteTrainerCommand"/>.</summary>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainersViewModel.DeleteTrainerCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:MyClientMaui.ViewModels.TrainersViewModel.DeleteTrainer"/>.</summary>
+        </member>
+        <member name="F:MyClientMaui.ViewModels.TrainersViewModel.deleteTrainerFromItemCommand">
+            <summary>The backing field for <see cref="P:MyClientMaui.ViewModels.TrainersViewModel.DeleteTrainerFromItemCommand"/>.</summary>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainersViewModel.DeleteTrainerFromItemCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:MyClientMaui.ViewModels.TrainersViewModel.DeleteTrainerFromItem(MyClientMaui.Models.DTOs.TrainerReadDto)"/>.</summary>
+        </member>
+        <member name="F:MyClientMaui.ViewModels.TrainersViewModel.editTrainerFromItemCommand">
+            <summary>The backing field for <see cref="P:MyClientMaui.ViewModels.TrainersViewModel.EditTrainerFromItemCommand"/>.</summary>
+        </member>
+        <member name="P:MyClientMaui.ViewModels.TrainersViewModel.EditTrainerFromItemCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:MyClientMaui.ViewModels.TrainersViewModel.EditTrainerFromItem(MyClientMaui.Models.DTOs.TrainerReadDto)"/>.</summary>
+        </member>
+        <member name="T:MyClientMaui.Resource">
+            <summary>
+            Android Resource Designer class.
+            Exposes the Android Resource designer assembly into the project Namespace.
+            </summary>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Button.TextColorTo(Microsoft.Maui.Controls.Button,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_DatePicker.TextColorTo(Microsoft.Maui.Controls.DatePicker,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Editor.TextColorTo(Microsoft.Maui.Controls.Editor,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Entry.TextColorTo(Microsoft.Maui.Controls.Entry,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_InputView.TextColorTo(Microsoft.Maui.Controls.InputView,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Label.TextColorTo(Microsoft.Maui.Controls.Label,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Picker.TextColorTo(Microsoft.Maui.Controls.Picker,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_RadioButton.TextColorTo(Microsoft.Maui.Controls.RadioButton,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_SearchBar.TextColorTo(Microsoft.Maui.Controls.SearchBar,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_TimePicker.TextColorTo(Microsoft.Maui.Controls.TimePicker,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TrainerId">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TrainerId" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TrainerName">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TrainerName" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.DateOfBirth">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "DateOfBirth" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.MobileNo">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "MobileNo" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Email">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Email" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Picture">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Picture" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsExperienced">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsExperienced" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.AvailableSkills">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "AvailableSkills" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SelectedAvailableSkill">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SelectedAvailableSkill" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.CurrentSkillExperience">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "CurrentSkillExperience" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TrainerSkills">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TrainerSkills" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.ImageSource">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "ImageSource" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Trainers">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Trainers" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsLoading">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsLoading" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SelectedTrainer">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SelectedTrainer" generated properties.</summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TrainerId">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TrainerId" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TrainerName">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TrainerName" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.DateOfBirth">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "DateOfBirth" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.MobileNo">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "MobileNo" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Email">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Email" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Picture">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Picture" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsExperienced">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsExperienced" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.AvailableSkills">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "AvailableSkills" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SelectedAvailableSkill">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SelectedAvailableSkill" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.CurrentSkillExperience">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "CurrentSkillExperience" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TrainerSkills">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TrainerSkills" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.ImageSource">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "ImageSource" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Trainers">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Trainers" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsLoading">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsLoading" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SelectedTrainer">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SelectedTrainer" generated properties.</summary>
+        </member>
+    </members>
+</doc>
